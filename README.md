@@ -1,16 +1,32 @@
-## Hi there 👋
+# NeatoCo | Applied AI & Product Engineering
 
-<!--
-**NeatoCo/NeatoCo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Executive-led software development focused on turning business problems into testable, durable software. My work spans product direction, architecture and engineering decisions, AI-assisted implementation, operational controls, and commercial readiness.
 
-Here are some ideas to get you started:
+## Current areas of work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Area | Engineering focus |
+| --- | --- |
+| Commercial SaaS | Product workflows, authentication and authorization, data models, integrations, billing boundaries, and staged releases. |
+| Agent systems | Persistent multi-agent workflows, task ownership, model routing, controlled tool access, retries, state reconciliation, and outcome tracking. |
+| Enterprise AI controls | Read-only data boundaries, synthetic test data, structured exception detection, evaluation suites, auditability, and human review. |
+| Platform infrastructure | Cloud and local inference, environment isolation, versioned source control, deployment checks, monitoring, and recovery planning. |
+
+These initiatives are at different stages of development. This overview does not assert production readiness, customer adoption, certifications, or validated performance targets.
+
+## How I approach engineering
+
+- **Start with requirements and evidence.** Define the intended user outcome, explicit scope, acceptance criteria, and failure conditions before expanding a build.
+- **Make autonomy accountable.** Assign ownership, bound actions and permissions, track state, surface failures, and escalate decisions rather than allowing silent errors or uncontrolled execution.
+- **Test before making claims.** Separate active execution time from elapsed time; compare throughput, qualification quality, latency, and cost per useful outcome using consistent criteria.
+- **Design for safe release.** Favor least privilege, read-only interfaces where appropriate, synthetic test fixtures, isolated staging, explicit release gates, and a recovery path.
+- **Document tradeoffs.** When weighing local versus hosted inference, or speed versus control, evaluate the operational cost, reliability, security implications, and measurable value rather than selecting technology for its own sake.
+
+## Technical review and evidence
+
+This account intentionally keeps application repositories private. The contribution graph provides an anonymized activity signal, not proof of code quality or sole authorship. Development is AI-assisted; reviewers should evaluate the actual requirements, decisions, implementation evidence, and tests rather than commit volume alone.
+
+Engineering leaders reviewing this profile may request a scoped private review. Depending on relevance and confidentiality, that can include redacted requirements or design decisions, sanitized demonstrations, test and evaluation summaries, and selected implementation evidence. Any repository access is individually approved; nothing is shared automatically.
+
+If you received this profile through a resume or professional introduction, request a review through that same private channel. Alternatively, [open a technical review request](https://github.com/NeatoCo/NeatoCo/issues) with a general area of interest only; do not post confidential or personal information in a public issue.
+
+This public repository contains documentation only. No application code, product identifiers, internal specifications, credentials, customer data, or proprietary commercial strategies are published here.
