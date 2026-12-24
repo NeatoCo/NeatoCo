@@ -2,6 +2,20 @@
 
 Executive-led software development focused on turning business problems into testable, durable software. My work spans product direction, architecture and engineering decisions, AI-assisted implementation, operational controls, and commercial readiness.
 
+## Evidence-backed case studies
+
+[Read all five engineering case studies](https://github.com/NeatoCo/NeatoCo/blob/main/CASE-STUDIES.md) — recorded evidence, technical decisions and explicit limitations.
+
+| Study | Recorded evidence |
+| --- | --- |
+| [Commercial SaaS development](https://github.com/NeatoCo/NeatoCo/blob/main/CASE-STUDIES.md#1-commercial-saas-development) | 3 successful isolated hosted workflow runs |
+| [Multi-agent orchestration](https://github.com/NeatoCo/NeatoCo/blob/main/CASE-STUDIES.md#2-persistent-multi-agent-orchestration) | 15 merged changes; 52 simulated hours reported |
+| [Enterprise AI controls](https://github.com/NeatoCo/NeatoCo/blob/main/CASE-STUDIES.md#3-enterprise-ai-controls) | 4,500/4,500 synthetic predicate cases; 270 software tests passed in a separate report |
+| [Local inference evaluation](https://github.com/NeatoCo/NeatoCo/blob/main/CASE-STUDIES.md#4-local-inference-evaluation) | 94/96 exact structured responses across repeated standard and holdout trials |
+| [Workflow benchmarking](https://github.com/NeatoCo/NeatoCo/blob/main/CASE-STUDIES.md#5-autonomous-workflow-benchmarking) | 500 candidates screened; 29 newly accepted on a bounded rerun |
+
+Results come from reviewed private development records, not independent certification or production performance. Scoped evidence review is available by approval.
+
 ## Current areas of work
 
 | Area | Engineering focus |
