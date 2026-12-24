@@ -2,6 +2,15 @@
 
 Executive-led software development focused on turning business problems into testable, durable software. My work spans product direction, architecture and engineering decisions, AI-assisted implementation, operational controls, and commercial readiness.
 
+## Enterprise value and operating discipline
+
+Technology is an operating lever, not an end in itself. These documents connect prior executive operating experience and current engineering work to measurable business outcomes, without identifying the underlying businesses.
+
+- [Enterprise value creation](https://github.com/NeatoCo/NeatoCo/blob/main/ENTERPRISE-VALUE.md) — historical source-reported operating outcomes, acquisition and integration discipline, and current validated development results.
+- [Measurement standards](https://github.com/NeatoCo/NeatoCo/blob/main/MEASUREMENT-STANDARDS.md) — how I distinguish realized results, historical reporting, bounded validation and modeled value; rules for attribution, unit economics and financial reconciliation.
+
+Historical outcomes are company-level and not solely attributed to one individual. No realized financial return from the current software work is asserted.
+
 ## Evidence-backed case studies
 
 [Read all five engineering case studies](https://github.com/NeatoCo/NeatoCo/blob/main/CASE-STUDIES.md) — recorded evidence, technical decisions and explicit limitations.
