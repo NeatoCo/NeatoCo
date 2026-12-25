@@ -11,6 +11,15 @@ Technology is an operating lever, not an end in itself. These documents connect 
 
 Historical outcomes are company-level and not solely attributed to one individual. No realized financial return from the current software work is asserted.
 
+## Technology diligence and integration
+
+Executive-led diligence and integration: define technical and operational questions, direct the review scope, evaluate evidence and translate decisions into accountable workstreams.
+
+- [Technology due diligence](https://github.com/NeatoCo/NeatoCo/blob/main/TECHNOLOGY-DUE-DILIGENCE.md) — architecture, product, engineering, infrastructure, security, data, operating workflows and technology economics; evidence requirements and an illustrative risk review.
+- [Technology integration](https://github.com/NeatoCo/NeatoCo/blob/main/TECHNOLOGY-INTEGRATION.md) — pre-close operational mapping, Day-one readiness, core integration planning, technical acceptance, migration and rollback controls, and value realization.
+
+Historical documents substantiate formal diligence and integration planning; synthetic examples illustrate the method, not verified deal outcomes.
+
 ## Evidence-backed case studies
 
 [Read all five engineering case studies](https://github.com/NeatoCo/NeatoCo/blob/main/CASE-STUDIES.md) — recorded evidence, technical decisions and explicit limitations.
